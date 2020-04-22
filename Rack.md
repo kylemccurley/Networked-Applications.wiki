@@ -8,3 +8,6 @@
 
 * Allows for Different Frameworks to Be Interchangeable
   * For a framework to render Ruby Code able to respond to routes and send responses, Rack creates a standard for Ruby code to follow. As such, the format for HTTP requests and responses is standardized, so frameworks are able to easily be interchanged with Ruby Code, without the need to reformat routes, responses, requests, etc.
+
+## Bottom Line
+Rack standardizes the communications between a web server and application code, making the infrastructure for an application much more flexible, legible, and smooth.
